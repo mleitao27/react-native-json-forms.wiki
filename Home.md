@@ -1,6 +1,6 @@
 # react-native-json-forms
 ## Description
-Tool to create forms in React Native from a JSON file containing the form description. This tool is compatible with forms created using [SurveyJS](https://surveyjs.io/) but contains some extra features and also allows extensions. Information about the elements and extensions can be found in the [Elements Page](https://github.com/mleitao27/react-native-json-forms/wiki/Elements).
+Tool to create forms in React Native from a JSON file containing the form description. This tool is compatible with forms created using [SurveyJS](https://surveyjs.io/) but contains some extra features and also allows extensions. Information about the elements can be found in the [Elements Page](https://github.com/mleitao27/react-native-json-forms/wiki/Elements) and information about extensions is in the [ExtensionsPage](https://github.com/mleitao27/react-native-json-forms/wiki/Extensions).
 ## Installation
 ```
 $ npm install --save react-native-json-forms
@@ -36,6 +36,6 @@ const FormScreen = props => {
 export default FormScreen;
 ```
 ### Props
-**json:**  
-**extension:**  
-**onSubmit:**  
+**json:**  passes a JSON file containing the description of the form structure and details.  
+**extension:**  passes a JavaScript file containing the description of the extension elements that the user wants to implement.
+**onSubmit:**  passes a function that receives an JavaScript object as argument containing the answer to the form.
