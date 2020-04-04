@@ -5,7 +5,7 @@ In this page is explained how to use each element in the json file that defines 
 ```json
 {
     "type": "boolean",
-    "name": "question8",
+    "name": "boolean title",
     "labelTrue": "Yes",
     "labelFalse": "No"
 }
@@ -14,45 +14,111 @@ In this page is explained how to use each element in the json file that defines 
 ```json
 {
     "type": "checkbox",
-    "name": "question2",
+    "name": "checkbox title",
     "choices": [
         "item1",
         "item2",
-        "item3"
+        "item3",
+        ...
     ]
 }
 ```
 ### Dropdown
 ```json
-
+{
+    "type": "dropdown",
+    "name": "dropdown title",
+    "choices": [
+        "item1",
+        "item2",
+        "item3",
+        ...
+    ]
+}
 ```
 ### Expression
 ```json
-
+{
+    "type": "expression",
+    "name": "expression title",
+    "commentText": "Other (describe)"
+}
 ```
 ### File
 ```json
-
+{
+    "type": "file",
+    "name": "file title",
+    "maxSize": 0
+}
 ```
 ### Html
 ```json
-
+{
+    "type": "html",
+    "name": "html title"
+}
 ```
 ### Image
 ```json
-
+{
+    "type": "image",
+    "name": "image title",
+    "imageLink": "https://surveyjs.io/Content/Images/examples/image-picker/lion.jpg"
+}
 ```
 ### Image Picker
 ```json
-
+{
+    "type": "imagepicker",
+    "name": "question7",
+    "choices": [
+        {
+            "value": "lion",
+            "imageLink": "https://surveyjs.io/Content/Images/examples/image-picker/lion.jpg"
+        },
+        {
+            "value": "giraffe",
+            "imageLink": "https://surveyjs.io/Content/Images/examples/image-picker/giraffe.jpg"
+        },
+        ...
+    ]
+}
 ```
 ### Matrix Dropdown
 ```json
-
+{
+    "type": "dropdown",
+    "name": "question4",
+    "choices": [
+        "item1",
+        "item2",
+        "item3",
+        ...
+    ]
+}
 ```
 ### Matrix Dynamic
 ```json
-
+{
+    "type": "matrixdynamic",
+    "name": "question15",
+    "columns": [
+        {
+            "name": "Column 1"
+        },
+        {
+            "name": "Column 2"
+        },
+        ...
+    ],
+    "choices": [
+        1,
+        2,
+        3,
+        ...
+    ]
+}
 ```
 ### Matrix
 ```json
