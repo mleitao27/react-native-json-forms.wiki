@@ -11,7 +11,7 @@ In this page is explained how to use each element in the json file that defines 
 }
 ```
 ### Checkbox
-```
+```json
 {
     "type": "checkbox",
     "name": "question2",
