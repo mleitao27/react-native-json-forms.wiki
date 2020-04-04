@@ -1,5 +1,5 @@
 # Elements
-In this page is explained how to use each element in the json file that defines the form.
+In this page is explained how to use each element in the json file that defines the form. Each of these elements can be added to the elements array mentioned in the [Home Page](https://github.com/mleitao27/react-native-json-forms/wiki/Home).
 ## Core Elements (SurveyJS compatible)
 ### Boolean
 ```json
