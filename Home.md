@@ -36,6 +36,6 @@ const FormScreen = props => {
 export default FormScreen;
 ```
 ### Props
-**json: **
-**extension: **
-**onSubmit: **
+**json:**
+**extension:**
+**onSubmit:**
