@@ -4,7 +4,7 @@ Tool to create forms in React Native from a json file containing the form descri
 ## Installation
 `$ npm install --save react-native-json-forms`
 ## Usage
-`
+```
 import React from 'react';
 import { View } from 'react-native';
 import data from '../../data/surveyjs.json';
@@ -21,4 +21,4 @@ const FormScreen = props => {
     );
 };
 export default FormScreen;
-`
+```
