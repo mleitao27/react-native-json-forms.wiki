@@ -71,7 +71,7 @@ In this page is explained how to use each element in the json file that defines 
 ```json
 {
     "type": "imagepicker",
-    "name": "question7",
+    "name": "imagepicker title",
     "choices": [
         {
             "value": "lion",
@@ -88,12 +88,26 @@ In this page is explained how to use each element in the json file that defines 
 ### Matrix Dropdown
 ```json
 {
-    "type": "dropdown",
-    "name": "question4",
+    "type": "matrixdropdown",
+    "name": "matrixdropdown title",
+    "columns": [
+        {
+            "name": "Column 1"
+        },
+        {
+            "name": "Column 2"
+        },
+        ...
+    ],
     "choices": [
-        "item1",
-        "item2",
-        "item3",
+        1,
+        2,
+        3,
+        ...
+    ],
+    "rows": [
+        "Row 1",
+        "Row 2",
         ...
     ]
 }
@@ -102,7 +116,7 @@ In this page is explained how to use each element in the json file that defines 
 ```json
 {
     "type": "matrixdynamic",
-    "name": "question15",
+    "name": "matrixdynamic title",
     "columns": [
         {
             "name": "Column 1"
@@ -122,42 +136,100 @@ In this page is explained how to use each element in the json file that defines 
 ```
 ### Matrix
 ```json
-
+{
+    "type": "matrix",
+    "name": "matrix title",
+    "columns": [
+        "Column 1",
+        "Column 2",
+        "Column 3",
+        ...
+    ],
+    "rows": [
+        "Row 1",
+        "Row 2",
+        ...
+    ]
+}
 ```
 ### Multiple Text
 ```json
-
+{
+    "type": "multipletext",
+    "name": "multipletext title",
+    "items": [
+        {
+            "name": "text1"
+        },
+        {
+            "name": "text2"
+        }
+    ]
+}
 ```
 ### Panel Dynamic
 ```json
-
+{
+    "type": "paneldynamic",
+    "name": "paneldynamic title"
+}
 ```
 ### Panel
 ```json
-
+{
+    "type": "panel",
+    "name": "panel title"
+}
 ```
 ### Radio
 ```json
-
+{
+    "type": "radiogroup",
+    "name": "radio title",
+    "choices": [
+        "item1",
+        "item2",
+        "item3"
+    ]
+}
 ```
 ### Rating
 ```json
-
+{
+    "type": "rating",
+    "name": "rating title"
+    }
 ```
 ### Text
 ```json
-
+{
+    "type": "text",
+    "name": "text title"
+}
 ```
 ## Extra Elements
 ### Date Picker
 ```json
-
+{
+    "type": "datepicker",
+    "name": "datepickerTitle",
+    "mode": "auto"
+}
 ```
 ### Range
 ```json
-
+{
+    "type": "range",
+    "name": "Range Title",
+    "min": 0,
+    "max": 200
+}
 ```
 ### Time Picker
 ```json
-
+{
+    "type": "timepicker",
+    "name": "timepickerTitle",
+    "mode": "auto"
+}
 ```
