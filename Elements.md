@@ -12,7 +12,15 @@ In this page is explained how to use each element in the json file that defines 
 ```
 ### Checkbox
 ```
-
+{
+    "type": "checkbox",
+    "name": "question2",
+    "choices": [
+        "item1",
+        "item2",
+        "item3"
+    ]
+}
 ```
 ### Dropdown
 ```
