@@ -23,75 +23,75 @@ In this page is explained how to use each element in the json file that defines 
 }
 ```
 ### Dropdown
-```
+```json
 
 ```
 ### Expression
-```
+```json
 
 ```
 ### File
-```
+```json
 
 ```
 ### Html
-```
+```json
 
 ```
 ### Image
-```
+```json
 
 ```
 ### Image Picker
-```
+```json
 
 ```
 ### Matrix Dropdown
-```
+```json
 
 ```
 ### Matrix Dynamic
-```
+```json
 
 ```
 ### Matrix
-```
+```json
 
 ```
 ### Multiple Text
-```
+```json
 
 ```
 ### Panel Dynamic
-```
+```json
 
 ```
 ### Panel
-```
+```json
 
 ```
 ### Radio
-```
+```json
 
 ```
 ### Rating
-```
+```json
 
 ```
 ### Text
-```
+```json
 
 ```
 ## Extra Elements
 ### Date Picker
-```
+```json
 
 ```
 ### Range
-```
+```json
 
 ```
 ### Time Picker
-```
+```json
 
 ```
