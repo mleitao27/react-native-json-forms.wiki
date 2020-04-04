@@ -7,25 +7,18 @@ Tool to create forms in React Native from a json file containing the form descri
 `
 import React from 'react';
 import { View } from 'react-native';
-
 import data from '../../data/surveyjs.json';
-
 import Form from '../Form';
-
 import FormExtension from '../../extension/FormExtension';
-
 const FormScreen = props => {
-
     const onSubmit = (data) => {
         console.log(data);
     };
-
     return (
         <View >
             <Form json={data} extension={FormExtension} onSubmit={onSubmit} />
         </View>
     );
 };
-
 export default FormScreen;
 `
