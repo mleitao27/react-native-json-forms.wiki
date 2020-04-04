@@ -36,6 +36,9 @@ const FormScreen = props => {
 export default FormScreen;
 ```
 ### Props
-**json:**  passes a JSON file containing the description of the form structure and details.  
-**extension:**  passes a JavaScript file containing the description of the extension elements that the user wants to implement.
-**onSubmit:**  passes a function that receives an JavaScript object as argument containing the answer to the form.
+#### json
+passes a JSON file containing the description of the form structure and details.  
+#### extension
+passes a JavaScript file containing the description of the extension elements that the user wants to implement.
+#### onSubmit
+passes a function that receives an JavaScript object as argument containing the answer to the form.
