@@ -2,7 +2,7 @@
 In this page is explained how to use each element in the json file that defines the form.
 ## Core Elements (SurveyJS compatible)
 ### Boolean
-```
+```json
 {
     "type": "boolean",
     "name": "question8",
