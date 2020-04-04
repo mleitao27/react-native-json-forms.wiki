@@ -3,7 +3,12 @@ In this page is explained how to use each element in the json file that defines 
 ## Core Elements (SurveyJS compatible)
 ### Boolean
 ```
-
+{
+    "type": "boolean",
+    "name": "question8",
+    "labelTrue": "Yes",
+    "labelFalse": "No"
+}
 ```
 ### Checkbox
 ```
