@@ -7,7 +7,7 @@ $ npm install --save react-native-json-forms
 ```
 ## Usage
 Bellow there is an example of usage of the **Form** component imported from the package. The **FormScreen** can be any application screen used as a parent component.
-```
+```javascript
 // Import stuff from react and react-native
 import React from 'react';
 import { View } from 'react-native';
