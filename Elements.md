@@ -222,7 +222,8 @@ In this page is explained how to use each element in the json file that defines 
     "type": "range",
     "name": "Range Title",
     "min": 0,
-    "max": 200
+    "max": 200,
+    "step": 1
 }
 ```
 ### Time Picker
