@@ -10,7 +10,7 @@ Extensibility mechanisms allow users to add custom form elements.
      ...
 }
 ```
-2 - Create the file imported 
+2 - Create the JavaScript file imported as FormExtension in the parent component (as shown in [Home Page](https://github.com/mleitao27/react-native-json-forms/wiki/Home) example). This file must contain an array (**ext**) with all the new elements that the user want to introduce with the extension. The components with the element logic must be imported (**ElementXYZ**). Each array position must contain a **type** field with the element's identifier used in the JSON file and a **component** field that the points to the actual component.
 ```
 import ElementXYZ from './ElementXYZ';
 
