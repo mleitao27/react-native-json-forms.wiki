@@ -2,7 +2,10 @@
 In this page is explained how to use each element in the json file that defines the form. Each of these elements can be added to the elements array mentioned in the [Home Page](https://github.com/mleitao27/react-native-json-forms/wiki/Home).
 
 All the available elements must have the **type** field which must take the value one of the values exemplified bellow. The **name** field is also required and common to all the elements, it must be a string that will be displayed above the input of each element in the form.
+
 ## Core Elements (SurveyJS compatible)
+In the Core Elements can found all the elements that are obtainable when creating a JSON form using [SurveyJS](https://surveyjs.io/). The JSON for these elements follows the exact syntax used by the SurveyJS tool.
+
 ### Boolean
 ```json
 {
@@ -209,7 +212,10 @@ All the available elements must have the **type** field which must take the valu
     "name": "text title"
 }
 ```
+
 ## Extra Elements
+The Extra Elements are not comprised by the SurveyJS tool but where developed to provide more options to the users of this package.
+
 ### Date Picker
 ```json
 {
