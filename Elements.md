@@ -1,5 +1,7 @@
 # Elements
-In this page is explained how to use each element in the json file that defines the form. Each of these elements can be added to the elements array mentioned in the [Home Page](https://github.com/mleitao27/react-native-json-forms/wiki/Home). All the available elements must have the **type** field which must take the value one of the values exemplified bellow. The **name** field is also required and common to all the elements, it must be a string that will be displayed above the input of each element in the form.
+In this page is explained how to use each element in the json file that defines the form. Each of these elements can be added to the elements array mentioned in the [Home Page](https://github.com/mleitao27/react-native-json-forms/wiki/Home).
+
+All the available elements must have the **type** field which must take the value one of the values exemplified bellow. The **name** field is also required and common to all the elements, it must be a string that will be displayed above the input of each element in the form.
 ## Core Elements (SurveyJS compatible)
 ### Boolean
 ```json
