@@ -7,6 +7,7 @@ All the available elements must have the **type** field which must take the valu
 In the Core Elements can found all the elements that are obtainable when creating a JSON form using [SurveyJS](https://surveyjs.io/). The JSON for these elements follows the exact syntax used by the SurveyJS tool.
 
 ### Boolean
+Switch button that can take the value of true(switch ON) or false(switch OFF). The **labelTrue** and **labelFalse** props are not used, they are just there for a compatibility issue with SurveyJS.
 ```json
 {
     "type": "boolean",
