@@ -17,6 +17,7 @@ Switch button that can take the value of true(switch ON) or false(switch OFF). T
 }
 ```
 ### Checkbox
+List of options that can be selected/unselected on press. State is shown with a checkbox icon. The **choices** array contains the items to be displayed in the list.
 ```json
 {
     "type": "checkbox",
