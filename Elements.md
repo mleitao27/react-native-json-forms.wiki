@@ -15,7 +15,6 @@ Switch button that can take the value of true(switch ON) or false(switch OFF). T
     "labelTrue": "Yes",
     "labelFalse": "No"
 }
-![boolean element](C:\Users\mleit\Desktop)
 ```
 ### Checkbox
 ```json
