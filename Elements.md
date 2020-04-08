@@ -30,6 +30,14 @@ List of options that can be selected/unselected on press. State is shown with a 
     ]
 }
 ```
+### Comment
+Text box where a comment can be written up to 240 characters.
+```
+{
+    "type": "comment",
+    "name": "comment title"
+}
+```
 ### Dropdown
 ```json
 {
