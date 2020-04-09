@@ -226,15 +226,20 @@ Text box where the user can leave a comment up to 240 characters.
 ## Extra Elements
 The Extra Elements are not comprised by the SurveyJS tool but where developed to provide more options to the users of this package.
 
-### Date Picker
+### DateTime Picker
+Date and time pickers. Props **type** selects if the element will allow to pick a date(datepicker) or a time(timepicker). The **mode** prop allows to pick date and time manually(manual) or to automatically(auto) select the current date or time.
+
 ```json
 {
-    "type": "datepicker",
-    "name": "datepickerTitle",
-    "mode": "auto"
+    "type": {"datepicker", "timepicker"},
+    "name": "datetimepickerTitle",
+    "mode": {"auto", "manual"}
 }
 ```
+
 ### Range
+Slider bar that will allow the user to choose a value between **min** and  **max** with a precision of **step**.
+
 ```json
 {
     "type": "range",
@@ -242,13 +247,5 @@ The Extra Elements are not comprised by the SurveyJS tool but where developed to
     "min": 0,
     "max": 200,
     "step": 1
-}
-```
-### Time Picker
-```json
-{
-    "type": "timepicker",
-    "name": "timepickerTitle",
-    "mode": "auto"
 }
 ```
