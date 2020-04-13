@@ -18,7 +18,7 @@ Switch button that can take the value of true(switch ON) or false(switch OFF). T
 }
 ```
 #### Answer
-```
+```json
 
 ```
 
@@ -38,7 +38,7 @@ List of options that can be selected/unselected on press. State is shown with a 
 }
 ```
 #### Answer
-```
+```json
 
 ```
 
@@ -52,7 +52,7 @@ Text box where the user can leave a comment up to 240 characters.
 }
 ```
 #### Answer
-```
+```json
 
 ```
 
@@ -71,7 +71,7 @@ Text box where the user can leave a comment up to 240 characters.
 }
 ```
 #### Answer
-```
+```json
 
 ```
 
@@ -85,7 +85,7 @@ Text box where the user can leave a comment up to 240 characters.
 }
 ```
 #### Answer
-```
+```json
 
 ```
 
@@ -99,7 +99,7 @@ Text box where the user can leave a comment up to 240 characters.
 }
 ```
 #### Answer
-```
+```json
 
 ```
 
@@ -112,7 +112,7 @@ Text box where the user can leave a comment up to 240 characters.
 }
 ```
 #### Answer
-```
+```json
 
 ```
 
@@ -126,7 +126,7 @@ Text box where the user can leave a comment up to 240 characters.
 }
 ```
 #### Answer
-```
+```json
 
 ```
 
@@ -150,7 +150,7 @@ Text box where the user can leave a comment up to 240 characters.
 }
 ```
 #### Answer
-```
+```json
 
 ```
 
@@ -183,7 +183,7 @@ Text box where the user can leave a comment up to 240 characters.
 }
 ```
 #### Answer
-```
+```json
 
 ```
 
@@ -211,7 +211,7 @@ Text box where the user can leave a comment up to 240 characters.
 }
 ```
 #### Answer
-```
+```json
 
 ```
 
@@ -235,7 +235,7 @@ Text box where the user can leave a comment up to 240 characters.
 }
 ```
 #### Answer
-```
+```json
 
 ```
 
@@ -256,7 +256,7 @@ Text box where the user can leave a comment up to 240 characters.
 }
 ```
 #### Answer
-```
+```json
 
 ```
 
@@ -269,7 +269,7 @@ Text box where the user can leave a comment up to 240 characters.
 }
 ```
 #### Answer
-```
+```json
 
 ```
 
@@ -282,7 +282,7 @@ Text box where the user can leave a comment up to 240 characters.
 }
 ```
 #### Answer
-```
+```json
 
 ```
 
@@ -300,7 +300,7 @@ Text box where the user can leave a comment up to 240 characters.
 }
 ```
 #### Answer
-```
+```json
 
 ```
 
@@ -313,7 +313,7 @@ Text box where the user can leave a comment up to 240 characters.
     }
 ```
 #### Answer
-```
+```json
 
 ```
 
@@ -326,7 +326,7 @@ Text box where the user can leave a comment up to 240 characters.
 }
 ```
 #### Answer
-```
+```json
 
 ```
 
@@ -344,7 +344,7 @@ Date and time pickers. Props **type** selects if the element will allow to pick 
 }
 ```
 #### Answer
-```
+```json
 
 ```
 
@@ -361,6 +361,6 @@ Slider bar that will allow the user to choose a value between **min** and  **max
 }
 ```
 #### Answer
-```
+```json
 
 ```
