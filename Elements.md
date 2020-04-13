@@ -21,7 +21,6 @@ Switch button that can take the value of true(switch ON) or false(switch OFF). T
 
 ```
 
-
 ### Checkbox
 List of options that can be selected/unselected on press. State is shown with a checkbox icon. The **choices** array contains the items to be displayed in the list.
 ```json
@@ -54,7 +53,6 @@ Text box where the user can leave a comment up to 240 characters.
 
 ```
 
-
 ### Dropdown
 ```json
 {
@@ -73,7 +71,6 @@ Text box where the user can leave a comment up to 240 characters.
 
 ```
 
-
 ### Expression
 ```json
 {
@@ -82,6 +79,11 @@ Text box where the user can leave a comment up to 240 characters.
     "commentText": "Other (describe)"
 }
 ```
+#### Answer
+```
+
+```
+
 ### File
 ```json
 {
@@ -90,6 +92,11 @@ Text box where the user can leave a comment up to 240 characters.
     "maxSize": 0
 }
 ```
+#### Answer
+```
+
+```
+
 ### Html
 ```json
 {
@@ -102,7 +109,6 @@ Text box where the user can leave a comment up to 240 characters.
 
 ```
 
-
 ### Image
 ```json
 {
@@ -111,6 +117,11 @@ Text box where the user can leave a comment up to 240 characters.
     "imageLink": "https://surveyjs.io/Content/Images/examples/image-picker/lion.jpg"
 }
 ```
+#### Answer
+```
+
+```
+
 ### Image Picker
 ```json
 {
@@ -133,7 +144,6 @@ Text box where the user can leave a comment up to 240 characters.
 ```
 
 ```
-
 
 ### Matrix Dropdown
 ```json
@@ -167,7 +177,6 @@ Text box where the user can leave a comment up to 240 characters.
 
 ```
 
-
 ### Matrix Dynamic
 ```json
 {
@@ -195,7 +204,6 @@ Text box where the user can leave a comment up to 240 characters.
 
 ```
 
-
 ### Matrix
 ```json
 {
@@ -214,6 +222,11 @@ Text box where the user can leave a comment up to 240 characters.
     ]
 }
 ```
+#### Answer
+```
+
+```
+
 ### Multiple Text
 ```json
 {
@@ -234,7 +247,6 @@ Text box where the user can leave a comment up to 240 characters.
 
 ```
 
-
 ### Panel Dynamic
 ```json
 {
@@ -247,7 +259,6 @@ Text box where the user can leave a comment up to 240 characters.
 
 ```
 
-
 ### Panel
 ```json
 {
@@ -259,7 +270,6 @@ Text box where the user can leave a comment up to 240 characters.
 ```
 
 ```
-
 
 ### Radio
 ```json
@@ -278,7 +288,6 @@ Text box where the user can leave a comment up to 240 characters.
 
 ```
 
-
 ### Rating
 ```json
 {
@@ -290,7 +299,6 @@ Text box where the user can leave a comment up to 240 characters.
 ```
 
 ```
-
 
 ### Text
 ```json
@@ -338,4 +346,3 @@ Slider bar that will allow the user to choose a value between **min** and  **max
 ```
 
 ```
-
