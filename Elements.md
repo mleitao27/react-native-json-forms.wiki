@@ -8,6 +8,7 @@ In the Core Elements can found all the elements that are obtainable when creatin
 
 ### Boolean
 Switch button that can take the value of true(switch ON) or false(switch OFF). The **labelTrue** and **labelFalse** props are not used, they are just there for a compatibility issue with SurveyJS.
+#### Usage
 ```json
 {
     "type": "boolean",
@@ -23,6 +24,7 @@ Switch button that can take the value of true(switch ON) or false(switch OFF). T
 
 ### Checkbox
 List of options that can be selected/unselected on press. State is shown with a checkbox icon. The **choices** array contains the items to be displayed in the list.
+#### Usage
 ```json
 {
     "type": "checkbox",
@@ -42,7 +44,8 @@ List of options that can be selected/unselected on press. State is shown with a 
 
 ### Comment
 Text box where the user can leave a comment up to 240 characters.
-```
+#### Usage
+```json
 {
     "type": "comment",
     "name": "comment title"
@@ -54,6 +57,7 @@ Text box where the user can leave a comment up to 240 characters.
 ```
 
 ### Dropdown
+#### Usage
 ```json
 {
     "type": "dropdown",
@@ -72,6 +76,7 @@ Text box where the user can leave a comment up to 240 characters.
 ```
 
 ### Expression
+#### Usage
 ```json
 {
     "type": "expression",
@@ -85,6 +90,7 @@ Text box where the user can leave a comment up to 240 characters.
 ```
 
 ### File
+#### Usage
 ```json
 {
     "type": "file",
@@ -98,6 +104,7 @@ Text box where the user can leave a comment up to 240 characters.
 ```
 
 ### Html
+#### Usage
 ```json
 {
     "type": "html",
@@ -110,6 +117,7 @@ Text box where the user can leave a comment up to 240 characters.
 ```
 
 ### Image
+#### Usage
 ```json
 {
     "type": "image",
@@ -123,6 +131,7 @@ Text box where the user can leave a comment up to 240 characters.
 ```
 
 ### Image Picker
+#### Usage
 ```json
 {
     "type": "imagepicker",
@@ -146,6 +155,7 @@ Text box where the user can leave a comment up to 240 characters.
 ```
 
 ### Matrix Dropdown
+#### Usage
 ```json
 {
     "type": "matrixdropdown",
@@ -178,6 +188,7 @@ Text box where the user can leave a comment up to 240 characters.
 ```
 
 ### Matrix Dynamic
+#### Usage
 ```json
 {
     "type": "matrixdynamic",
@@ -205,6 +216,7 @@ Text box where the user can leave a comment up to 240 characters.
 ```
 
 ### Matrix
+#### Usage
 ```json
 {
     "type": "matrix",
@@ -228,6 +240,7 @@ Text box where the user can leave a comment up to 240 characters.
 ```
 
 ### Multiple Text
+#### Usage
 ```json
 {
     "type": "multipletext",
@@ -248,6 +261,7 @@ Text box where the user can leave a comment up to 240 characters.
 ```
 
 ### Panel Dynamic
+#### Usage
 ```json
 {
     "type": "paneldynamic",
@@ -260,6 +274,7 @@ Text box where the user can leave a comment up to 240 characters.
 ```
 
 ### Panel
+#### Usage
 ```json
 {
     "type": "panel",
@@ -272,6 +287,7 @@ Text box where the user can leave a comment up to 240 characters.
 ```
 
 ### Radio
+#### Usage
 ```json
 {
     "type": "radiogroup",
@@ -289,6 +305,7 @@ Text box where the user can leave a comment up to 240 characters.
 ```
 
 ### Rating
+#### Usage
 ```json
 {
     "type": "rating",
@@ -301,6 +318,7 @@ Text box where the user can leave a comment up to 240 characters.
 ```
 
 ### Text
+#### Usage
 ```json
 {
     "type": "text",
@@ -317,7 +335,7 @@ The Extra Elements are not comprised by the SurveyJS tool but where developed to
 
 ### DateTime Picker
 Date and time pickers. Props **type** selects if the element will allow to pick a date(datepicker) or a time(timepicker). The **mode** prop allows to pick date and time manually(manual) or to automatically(auto) select the current date or time.
-
+#### Usage
 ```json
 {
     "type": {"datepicker", "timepicker"},
@@ -332,7 +350,7 @@ Date and time pickers. Props **type** selects if the element will allow to pick 
 
 ### Range
 Slider bar that will allow the user to choose a value between **min** and  **max** with a precision of **step**.
-
+#### Usage
 ```json
 {
     "type": "range",
