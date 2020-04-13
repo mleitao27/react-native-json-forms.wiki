@@ -16,6 +16,12 @@ Switch button that can take the value of true(switch ON) or false(switch OFF). T
     "labelFalse": "No"
 }
 ```
+#### Answer
+```
+
+```
+
+
 ### Checkbox
 List of options that can be selected/unselected on press. State is shown with a checkbox icon. The **choices** array contains the items to be displayed in the list.
 ```json
@@ -30,6 +36,11 @@ List of options that can be selected/unselected on press. State is shown with a 
     ]
 }
 ```
+#### Answer
+```
+
+```
+
 ### Comment
 Text box where the user can leave a comment up to 240 characters.
 ```
@@ -38,6 +49,12 @@ Text box where the user can leave a comment up to 240 characters.
     "name": "comment title"
 }
 ```
+#### Answer
+```
+
+```
+
+
 ### Dropdown
 ```json
 {
@@ -51,6 +68,12 @@ Text box where the user can leave a comment up to 240 characters.
     ]
 }
 ```
+#### Answer
+```
+
+```
+
+
 ### Expression
 ```json
 {
@@ -74,6 +97,12 @@ Text box where the user can leave a comment up to 240 characters.
     "name": "html title"
 }
 ```
+#### Answer
+```
+
+```
+
+
 ### Image
 ```json
 {
@@ -100,6 +129,12 @@ Text box where the user can leave a comment up to 240 characters.
     ]
 }
 ```
+#### Answer
+```
+
+```
+
+
 ### Matrix Dropdown
 ```json
 {
@@ -127,6 +162,12 @@ Text box where the user can leave a comment up to 240 characters.
     ]
 }
 ```
+#### Answer
+```
+
+```
+
+
 ### Matrix Dynamic
 ```json
 {
@@ -149,6 +190,12 @@ Text box where the user can leave a comment up to 240 characters.
     ]
 }
 ```
+#### Answer
+```
+
+```
+
+
 ### Matrix
 ```json
 {
@@ -182,6 +229,12 @@ Text box where the user can leave a comment up to 240 characters.
     ]
 }
 ```
+#### Answer
+```
+
+```
+
+
 ### Panel Dynamic
 ```json
 {
@@ -189,6 +242,12 @@ Text box where the user can leave a comment up to 240 characters.
     "name": "paneldynamic title"
 }
 ```
+#### Answer
+```
+
+```
+
+
 ### Panel
 ```json
 {
@@ -196,6 +255,12 @@ Text box where the user can leave a comment up to 240 characters.
     "name": "panel title"
 }
 ```
+#### Answer
+```
+
+```
+
+
 ### Radio
 ```json
 {
@@ -208,6 +273,12 @@ Text box where the user can leave a comment up to 240 characters.
     ]
 }
 ```
+#### Answer
+```
+
+```
+
+
 ### Rating
 ```json
 {
@@ -215,12 +286,22 @@ Text box where the user can leave a comment up to 240 characters.
     "name": "rating title"
     }
 ```
+#### Answer
+```
+
+```
+
+
 ### Text
 ```json
 {
     "type": "text",
     "name": "text title"
 }
+```
+#### Answer
+```
+
 ```
 
 ## Extra Elements
@@ -236,6 +317,10 @@ Date and time pickers. Props **type** selects if the element will allow to pick 
     "mode": {"auto", "manual"}
 }
 ```
+#### Answer
+```
+
+```
 
 ### Range
 Slider bar that will allow the user to choose a value between **min** and  **max** with a precision of **step**.
@@ -249,3 +334,8 @@ Slider bar that will allow the user to choose a value between **min** and  **max
     "step": 1
 }
 ```
+#### Answer
+```
+
+```
+
