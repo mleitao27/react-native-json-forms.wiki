@@ -39,7 +39,12 @@ List of options that can be selected/unselected on press. State is shown with a 
 ```
 #### Answer
 ```json
-
+{
+    "type": "checkbox",
+    "value": Array [
+      "item2",
+    ],
+}
 ```
 
 ### Comment
