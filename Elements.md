@@ -61,7 +61,10 @@ Text box where the user can leave a comment up to 240 characters.
 ```
 #### Answer
 ```json
-
+{
+    "type": "comment",
+    "value": "This is a test.",
+}
 ```
 
 ### Dropdown
@@ -88,6 +91,7 @@ Allows user to select one single output in a dropdown menu of **choices**.
 ```
 
 ### Expression
+A read-only component to deploy an expression to the user.
 #### Usage
 ```json
 {
@@ -96,12 +100,9 @@ Allows user to select one single output in a dropdown menu of **choices**.
     "commentText": "Other (describe)"
 }
 ```
-#### Answer
-```json
-
-```
 
 ### File
+
 #### Usage
 ```json
 {
