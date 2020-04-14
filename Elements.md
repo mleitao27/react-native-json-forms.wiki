@@ -57,6 +57,7 @@ Text box where the user can leave a comment up to 240 characters.
 ```
 
 ### Dropdown
+Allows user to select one single output in a dropdown menu of **choices**.
 #### Usage
 ```json
 {
@@ -104,11 +105,13 @@ Text box where the user can leave a comment up to 240 characters.
 ```
 
 ### Html
+Form that displays to the user in a new window the html code provided.
 #### Usage
 ```json
 {
     "type": "html",
-    "name": "html title"
+    "name": "question10",
+    "html": "<html><head><meta name='viewport' content='width=device-width, initial-scale=1'></head><body><div><p>Html Element</p></div></body></html>"
 }
 ```
 #### Answer
@@ -117,6 +120,7 @@ Text box where the user can leave a comment up to 240 characters.
 ```
 
 ### Image
+Form element that displays an Image to the user, having an **imageLink** prop containing the link of the image to be rendered.
 #### Usage
 ```json
 {
@@ -131,6 +135,7 @@ Text box where the user can leave a comment up to 240 characters.
 ```
 
 ### Image Picker
+Allows user to select image(s) displayed in a grid. Each image has a **imageLink** prop containing the link of the image to be rendered, having a **value** associated with it.
 #### Usage
 ```json
 {
@@ -155,6 +160,7 @@ Text box where the user can leave a comment up to 240 characters.
 ```
 
 ### Matrix Dropdown
+Form displayed as a matrix that allows user to choose a value from the **choices** prop for each **column** and **row** with a dropdown menu system.
 #### Usage
 ```json
 {
@@ -216,6 +222,7 @@ Text box where the user can leave a comment up to 240 characters.
 ```
 
 ### Matrix
+Form displayed as a matrix that allows user to choose a **column** for each **row** with a radio buttons system.
 #### Usage
 ```json
 {
