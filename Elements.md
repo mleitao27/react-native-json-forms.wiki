@@ -236,10 +236,23 @@ Text box where the user can leave a comment up to 240 characters.
 ```
 #### Answer
 ```json
-
+{
+    "type": "matrix",
+    "value": Array [
+      Object {
+        "column": "Column 1",
+        "row": "Row 1",
+      },
+      Object {
+        "column": "Column 2",
+        "row": "Row 2",
+      },
+    ],
+ }
 ```
 
 ### Multiple Text
+Provides multiple simple Text Input Box, allowing the user to submit text data for each displayed box.
 #### Usage
 ```json
 {
@@ -257,10 +270,22 @@ Text box where the user can leave a comment up to 240 characters.
 ```
 #### Answer
 ```json
-
+{
+    "type": "multipletext",
+    "value": Array [
+      Object {
+        "name": "text1",
+        "value": "teste 1",
+      },
+      Object {
+        "name": "text2",
+        "value": "teste 2",
+      },
+    ],
+}
 ```
 
-### Panel Dynamic [NOT YET IMPLEMENTED]
+### Panel Dynamic [Not yet Implemented]
 #### Usage
 ```json
 {
@@ -273,7 +298,7 @@ Text box where the user can leave a comment up to 240 characters.
 
 ```
 
-### Panel
+### Panel [Not yet Implemented]
 #### Usage
 ```json
 {
