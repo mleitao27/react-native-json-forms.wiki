@@ -187,7 +187,7 @@ Text box where the user can leave a comment up to 240 characters.
 
 ```
 
-### Matrix Dynamic
+### Matrix Dynamic [NOT YET IMPLEMENTED]
 #### Usage
 ```json
 {
@@ -260,7 +260,7 @@ Text box where the user can leave a comment up to 240 characters.
 
 ```
 
-### Panel Dynamic
+### Panel Dynamic [NOT YET IMPLEMENTED]
 #### Usage
 ```json
 {
@@ -333,6 +333,19 @@ Text box where the user can leave a comment up to 240 characters.
 ## Extra Elements
 The Extra Elements are not comprised by the SurveyJS tool but where developed to provide more options to the users of this package.
 
+### Camera
+Date and time pickers. Props **type** selects if the element will allow to pick a date(datepicker) or a time(timepicker). The **mode** prop allows to pick date and time manually(manual) or to automatically(auto) select the current date or time.
+#### Usage
+```json
+{
+    "type": "camera",
+    "name": "Camera Title"
+}
+```
+#### Answer
+```json
+
+```
 ### DateTime Picker
 Date and time pickers. Props **type** selects if the element will allow to pick a date(datepicker) or a time(timepicker). The **mode** prop allows to pick date and time manually(manual) or to automatically(auto) select the current date or time.
 #### Usage
@@ -349,7 +362,7 @@ Date and time pickers. Props **type** selects if the element will allow to pick 
 ```
 
 ### Range
-Slider bar that will allow the user to choose a value between **min** and  **max** with a precision of **step**.
+Slider bar that will allow the user to choose a value between **min** and  **max** with a precision of **step**, being this last one set to 1 by default if not defined by user.
 #### Usage
 ```json
 {
