@@ -78,7 +78,10 @@ Allows user to select one single output in a dropdown menu of **choices**.
 ```
 #### Answer
 ```json
-
+{
+    "type": "dropdown",
+    "value": "item3",
+}
 ```
 
 ### Expression
