@@ -19,7 +19,10 @@ Switch button that can take the value of true(switch ON) or false(switch OFF). T
 ```
 #### Answer
 ```json
-
+{
+    "type": "boolean",
+    "value": true,
+}
 ```
 
 ### Checkbox
