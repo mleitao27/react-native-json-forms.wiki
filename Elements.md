@@ -114,10 +114,6 @@ Form that displays to the user in a new window the html code provided.
     "html": "<html><head><meta name='viewport' content='width=device-width, initial-scale=1'></head><body><div><p>Html Element</p></div></body></html>"
 }
 ```
-#### Answer
-```json
-
-```
 
 ### Image
 Form element that displays an Image to the user, having an **imageLink** prop containing the link of the image to be rendered.
@@ -128,10 +124,6 @@ Form element that displays an Image to the user, having an **imageLink** prop co
     "name": "image title",
     "imageLink": "https://surveyjs.io/Content/Images/examples/image-picker/lion.jpg"
 }
-```
-#### Answer
-```json
-
 ```
 
 ### Image Picker
@@ -156,7 +148,13 @@ Allows user to select image(s) displayed in a grid. Each image has a **imageLink
 ```
 #### Answer
 ```json
-
+{
+    "type": "imagepicker",
+    "value": Array [
+      "lion",
+      "camel",
+    ],
+  },
 ```
 
 ### Matrix Dropdown
@@ -190,7 +188,35 @@ Form displayed as a matrix that allows user to choose a value from the **choices
 ```
 #### Answer
 ```json
-
+{
+    "type": "matrixdropdown",
+    "value": Array [
+      Array [
+        Object {
+          "column": "Column 1",
+          "row": "Row 1",
+          "value": 1,
+        },
+        Object {
+          "column": "Column 2",
+          "row": "Row 1",
+          "value": 2,
+        },
+      ],
+      Array [
+        Object {
+          "column": "Column 1",
+          "row": "Row 2",
+          "value": 5,
+        },
+        Object {
+          "column": "Column 2",
+          "row": "Row 2",
+          "value": 4,
+        },
+      ],
+    ],
+}
 ```
 
 ### Matrix Dynamic [NOT YET IMPLEMENTED]
@@ -255,7 +281,7 @@ Form displayed as a matrix that allows user to choose a **column** for each **ro
         "row": "Row 2",
       },
     ],
- }
+}
 ```
 
 ### Multiple Text
