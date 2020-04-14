@@ -287,6 +287,7 @@ Text box where the user can leave a comment up to 240 characters.
 ```
 
 ### Radio
+Provides **choiches** to the user in a Radio choice system, having a single output after submission.
 #### Usage
 ```json
 {
@@ -301,10 +302,14 @@ Text box where the user can leave a comment up to 240 characters.
 ```
 #### Answer
 ```json
-
+{
+    "type": "radiogroup",
+    "value": "item3",
+}
 ```
 
 ### Rating
+Allows user to evaluate in a 0 to 5 star rating system.
 #### Usage
 ```json
 {
@@ -314,10 +319,14 @@ Text box where the user can leave a comment up to 240 characters.
 ```
 #### Answer
 ```json
-
+{
+    "type": "rating",
+    "value": 4,
+}
 ```
 
 ### Text
+Provides a simple Text Input Box, allowing the user to submit text data.
 #### Usage
 ```json
 {
@@ -327,7 +336,10 @@ Text box where the user can leave a comment up to 240 characters.
 ```
 #### Answer
 ```json
-
+{
+    "type": "text",
+    "value": "test",
+}
 ```
 
 ## Extra Elements
@@ -346,19 +358,39 @@ Date and time pickers. Props **type** selects if the element will allow to pick 
 ```json
 
 ```
-### DateTime Picker
-Date and time pickers. Props **type** selects if the element will allow to pick a date(datepicker) or a time(timepicker). The **mode** prop allows to pick date and time manually(manual) or to automatically(auto) select the current date or time.
+### Date Picker
+Allows user to pick a specific date. The **mode** prop allows to pick it manually(manual) or to automatically(auto) select the current date.
 #### Usage
 ```json
 {
-    "type": {"datepicker", "timepicker"},
-    "name": "datetimepickerTitle",
-    "mode": {"auto", "manual"}
+    "type": "datepicker",
+    "name": "Datepicker Title",
+    "mode": "manual"
 }
 ```
 #### Answer
 ```json
-
+{
+    "type": "datepicker",
+    "value": "26-7-2020",
+}
+```
+### Time Picker
+Allows user to pick a specific time. The **mode** prop allows to pick it manually(manual) or to automatically(auto) select the current time.
+#### Usage
+```json
+{
+    "type": "timepicker",
+    "name": "Timepicker Title",
+    "mode": "manual"
+}
+```
+#### Answer
+```json
+{
+    "type": "timepicker",
+    "value": "4:9:30",
+}
 ```
 
 ### Range
@@ -375,5 +407,8 @@ Slider bar that will allow the user to choose a value between **min** and  **max
 ```
 #### Answer
 ```json
-
+{
+    "type": "range",
+    "value": 124,
+}
 ```
