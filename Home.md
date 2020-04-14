@@ -10,7 +10,7 @@ Bellow there is an example of usage of the **Form** component imported from the 
 ```javascript
 // Import stuff from react and react-native
 import React from 'react';
-import { View } from 'react-native';
+import { ScrollView } from 'react-native';
 // Import the component from the package
 import Form from 'react-native-json-forms';
 
@@ -27,9 +27,9 @@ const FormScreen = props => {
     };
     // Render component
     return (
-        <View>
+        <ScrollView>
             <Form json={data} extension={FormExtension} onSubmit={onSubmit} />
-        </View>
+        </ScrollView>
     );
 };
 
