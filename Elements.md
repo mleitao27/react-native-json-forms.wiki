@@ -231,7 +231,7 @@ Form displayed as a matrix that allows user to choose a value from the **choices
 }
 ```
 
-### Matrix Dynamic [NOT YET IMPLEMENTED]
+### Matrix Dynamic [Not yet Implemented]
 #### Usage
 ```json
 {
