@@ -279,7 +279,7 @@ The answer's **value** is an array where each of its elements is another array w
 ```
 
 ### Matrix
-Form displayed as a matrix that allows user to choose a **column** for each **row** with a radio buttons system.
+Form element that displays a matrix that allows user to choose a **column** for each **row** with a radio buttons system.
 #### Usage
 ```json
 {
@@ -300,6 +300,7 @@ Form displayed as a matrix that allows user to choose a **column** for each **ro
 ```
 
 #### Answer
+In the answer can be found an array containing objects with the combination of rows and columns selected by the user.
 ```json
 {
     "type": "matrix",
@@ -318,7 +319,7 @@ Form displayed as a matrix that allows user to choose a **column** for each **ro
 ```
 
 ### Multiple Text
-Provides multiple simple Text Input Box, allowing the user to submit text data for each displayed box.
+Provides multiple simple text input box, allowing the user to submit text data for each displayed box. Each simple text input have a maximum number of 40 characters.
 #### Usage
 ```json
 {
@@ -330,24 +331,27 @@ Provides multiple simple Text Input Box, allowing the user to submit text data f
         },
         {
             "name": "text2"
-        }
+        },
+        ...
     ]
 }
 ```
 #### Answer
+The answer's **value** is an array of objects, where is object has a **name** corresponding to the title given to the input field of the form and a **value** with the text inserted by the user.
 ```json
 {
     "type": "multipletext",
-    "value": Array [
-      Object {
-        "name": "text1",
-        "value": "teste 1",
-      },
-      Object {
-        "name": "text2",
-        "value": "teste 2",
-      },
-    ],
+    "value": [
+        {
+            "name": "text1",
+            "value": "teste 1"
+        },
+        {
+            "name": "text2",
+            "value": "teste 2"
+        },
+        ...
+    ]
 }
 ```
 
@@ -378,7 +382,7 @@ Provides multiple simple Text Input Box, allowing the user to submit text data f
 ```
 
 ### Radio
-Provides **choiches** to the user in a Radio choice system, having a single output after submission.
+Provides **choices** to the user in a Radio choice system, having a single output after submission.
 #### Usage
 ```json
 {
@@ -392,32 +396,34 @@ Provides **choiches** to the user in a Radio choice system, having a single outp
 }
 ```
 #### Answer
+The **value** field will have one of the options from the **choices** array mention previously.
 ```json
 {
     "type": "radiogroup",
-    "value": "item3",
+    "value": "item3"
 }
 ```
 
 ### Rating
-Allows user to evaluate in a 0 to 5 star rating system.
+Allows user to evaluate in a 0 to 5 star rating system. The element uses star icons to represent the classification instead of numbers.
 #### Usage
 ```json
 {
     "type": "rating",
     "name": "rating title"
-    }
+}
 ```
 #### Answer
+The answer's **value** contains the rating value given by the user.
 ```json
 {
     "type": "rating",
-    "value": 4,
+    "value": 4
 }
 ```
 
 ### Text
-Provides a simple Text Input Box, allowing the user to submit text data.
+Provides a simple text input box, allowing the user to submit text data up to 40 characters.
 #### Usage
 ```json
 {
@@ -426,10 +432,11 @@ Provides a simple Text Input Box, allowing the user to submit text data.
 }
 ```
 #### Answer
+The answer's **values** field holds the inputed text.
 ```json
 {
     "type": "text",
-    "value": "test",
+    "value": "text input data"
 }
 ```
 
