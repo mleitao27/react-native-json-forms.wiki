@@ -17,8 +17,8 @@ Switch button that can take the value of true(switch ON) or false(switch OFF). T
     "labelFalse": "No"
 }
 ```
-The **value** field in the answer can be **true** or **false** depending on the user's answer.
 #### Answer
+The **value** field in the answer can be **true** or **false** depending on the user's answer.
 ```json
 {
     "type": "boolean",
@@ -41,8 +41,8 @@ List of options that can be selected/unselected on press. State is shown with a 
     ]
 }
 ```
-The **value** field contains an array with the selected options, the array elements can only be a combinations of the ones in the **choices** array mentioned before.
 #### Answer
+The **value** field contains an array with the selected options, the array elements can only be a combinations of the ones in the **choices** array mentioned before.
 ```json
 {
     "type": "checkbox",
@@ -62,8 +62,8 @@ Text box where the user can leave a comment up to 240 characters. This element i
     "name": "comment title"
 }
 ```
-The answer's **value** holds the text inserted by the user.
 #### Answer
+The answer's **value** holds the text inserted by the user.
 ```json
 {
     "type": "comment",
@@ -86,8 +86,8 @@ Allows user to select one single output in a dropdown menu of **choices**.
     ]
 }
 ```
-The **value** field contains the option selected from the question **choices** array via the dropdown.
 #### Answer
+The **value** field contains the option selected from the question **choices** array via the dropdown.
 ```json
 {
     "type": "dropdown",
@@ -118,8 +118,8 @@ This element allows the user to pick and upload a file from its device. This fil
     "maxSize": 0
 }
 ```
-The answer's **value** field will have the base64 file data.
 #### Answer
+The answer's **value** field will have the base64 file data.
 ```json
 {
     "type": "file",
@@ -171,8 +171,8 @@ Allows user to select image(s) displayed in a grid. Each image has a **imageLink
     ]
 }
 ```
-The answer will have an array in the **value** field containing the values associated with the picked images.
 #### Answer
+The answer will have an array in the **value** field containing the values associated with the picked images.
 ```json
 {
     "type": "imagepicker",
@@ -185,7 +185,7 @@ The answer will have an array in the **value** field containing the values assoc
 ```
 
 ### Matrix Dropdown
-Form displayed as a matrix that allows user to choose a value from the **choices** prop for each **column** and **row** with a dropdown menu system.
+Form element displayed as a matrix that allows user to choose a value from the **choices** prop for each **column** and **row** with a dropdown menu system.
 #### Usage
 ```json
 {
@@ -214,35 +214,39 @@ Form displayed as a matrix that allows user to choose a value from the **choices
 }
 ```
 #### Answer
+The answer's **value** is an array where each of its elements is another array with the values selected for each columns of a certain row.
 ```json
 {
     "type": "matrixdropdown",
-    "value": Array [
-      Array [
-        Object {
-          "column": "Column 1",
-          "row": "Row 1",
-          "value": 1,
-        },
-        Object {
-          "column": "Column 2",
-          "row": "Row 1",
-          "value": 2,
-        },
-      ],
-      Array [
-        Object {
-          "column": "Column 1",
-          "row": "Row 2",
-          "value": 5,
-        },
-        Object {
-          "column": "Column 2",
-          "row": "Row 2",
-          "value": 4,
-        },
-      ],
-    ],
+    "value": [
+        [
+            {
+                "column": "Column 1",
+                "row": "Row 1",
+                "value": 1
+            },
+            {
+                "column": "Column 2",
+                "row": "Row 1",
+                "value": 2
+            },
+            ...
+        ],
+        [
+            {
+                "column": "Column 1",
+                "row": "Row 2",
+                "value": 5
+            },
+            {
+                "column": "Column 2",
+                "row": "Row 2",
+                "value": 4
+            },
+            ...
+        ],
+        ...
+    ]
 }
 ```
 
@@ -294,20 +298,22 @@ Form displayed as a matrix that allows user to choose a **column** for each **ro
     ]
 }
 ```
+
 #### Answer
 ```json
 {
     "type": "matrix",
-    "value": Array [
-      Object {
-        "column": "Column 1",
-        "row": "Row 1",
-      },
-      Object {
-        "column": "Column 2",
-        "row": "Row 2",
-      },
-    ],
+    "value": [
+        {
+            "column": "Column 1",
+            "row": "Row 1"
+        },
+        {
+            "column": "Column 2",
+            "row": "Row 2"
+        },
+        ...
+    ]
 }
 ```
 
