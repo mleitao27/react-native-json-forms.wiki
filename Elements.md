@@ -22,7 +22,7 @@ The **value** field in the answer can be **true** or **false** depending on the 
 ```json
 {
     "type": "boolean",
-    "value": true,
+    "value": {"true", "false"}
 }
 ```
 
@@ -46,9 +46,10 @@ The **value** field contains an array with the selected options, the array eleme
 ```json
 {
     "type": "checkbox",
-    "value": Array [
-      "item2",
-    ],
+    "value": [
+        "item2",
+        ...
+    ]
 }
 ```
 
@@ -66,7 +67,7 @@ The answer's **value** holds the text inserted by the user.
 ```json
 {
     "type": "comment",
-    "value": "This is a test comment.",
+    "value": "This is a test comment."
 }
 ```
 
@@ -90,7 +91,7 @@ The **value** field contains the option selected from the question **choices** a
 ```json
 {
     "type": "dropdown",
-    "value": "item3",
+    "value": "item3"
 }
 ```
 
@@ -171,11 +172,12 @@ The answer will have an array in the **value** field containing the values assoc
 ```json
 {
     "type": "imagepicker",
-    "value": Array [
-      "lion",
-      "camel",
-    ],
-  },
+    "value": [
+        "lion",
+        "giraffe",
+        ...
+    ]
+}
 ```
 
 ### Matrix Dropdown
