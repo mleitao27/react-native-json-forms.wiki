@@ -1,7 +1,7 @@
 # Elements
 In this page is explained how to use each element in the json file that defines the form. Each of these elements can be added to the elements array mentioned in the [README](https://github.com/mleitao27/react-native-json-forms).
 
-All the available elements must have the **type** field which must take the value one of the values exemplified bellow. The **name** field is also required and common to all the elements, it must be a string that will be displayed above the input of each element in the form.
+All the available elements must have the **type** field which must take the value one of the values exemplified bellow. The **name** field is also required and common to all the elements, it must be a string that will be displayed above the input of each element in the form. All the answers to every element contain an **type** field that has the same value of the one in the question(element) that originated that answer.
 
 ## Core Elements (SurveyJS compatible)
 In the Core Elements can found all the elements that are obtainable when creating a JSON form using [SurveyJS](https://surveyjs.io/). The JSON for these elements follows the exact syntax used by the SurveyJS tool.
@@ -17,6 +17,7 @@ Switch button that can take the value of true(switch ON) or false(switch OFF). T
     "labelFalse": "No"
 }
 ```
+The **value** field in the answer can be **true** or **false** depending on the user's answer.
 #### Answer
 ```json
 {
@@ -40,6 +41,7 @@ List of options that can be selected/unselected on press. State is shown with a 
     ]
 }
 ```
+The **value** field contains an array with the selected options, the array elements can only be a combinations of the ones in the **choices** array mentioned before.
 #### Answer
 ```json
 {
@@ -51,7 +53,7 @@ List of options that can be selected/unselected on press. State is shown with a 
 ```
 
 ### Comment
-Text box where the user can leave a comment up to 240 characters.
+Text box where the user can leave a comment up to 240 characters. This element is ideal for larger text inputs.
 #### Usage
 ```json
 {
@@ -59,11 +61,12 @@ Text box where the user can leave a comment up to 240 characters.
     "name": "comment title"
 }
 ```
+The answer's **value** holds the text inserted by the user.
 #### Answer
 ```json
 {
     "type": "comment",
-    "value": "This is a test.",
+    "value": "This is a test comment.",
 }
 ```
 
@@ -82,6 +85,7 @@ Allows user to select one single output in a dropdown menu of **choices**.
     ]
 }
 ```
+The **value** field contains the option selected from the question **choices** array via the dropdown.
 #### Answer
 ```json
 {
@@ -100,8 +104,10 @@ A read-only component to deploy an expression to the user.
     "commentText": "Other (describe)"
 }
 ```
+This element does not produce an answer.
 
 ### File
+This element allows the user to pick and upload a file from its device. This file will encoded in base64 and sent as part of the answer to the survey. The **maxSize** prop is used to set a maximum size of the selected files, in the current version this is functionality is not implemented.
 
 #### Usage
 ```json
@@ -117,7 +123,7 @@ A read-only component to deploy an expression to the user.
 ```
 
 ### Html
-Form that displays to the user in a new window the html code provided.
+Form element that displays the code html code received through the **html** field. In the form page this element will render a display area with a limited height, it is possible to expand the display area by clicking on it. Allow the user to visualize the entire html if the default height is not enought to do so. The might be some issues with font size of the displayed html, this can be solve by adding to the html code the **head** with the **meta** showed below.
 #### Usage
 ```json
 {
@@ -126,9 +132,10 @@ Form that displays to the user in a new window the html code provided.
     "html": "<html><head><meta name='viewport' content='width=device-width, initial-scale=1'></head><body><div><p>Html Element</p></div></body></html>"
 }
 ```
+This element does not produce an answer.
 
 ### Image
-Form element that displays an Image to the user, having an **imageLink** prop containing the link of the image to be rendered.
+Form element that displays an Image to the user, having an **imageLink** prop containing the link of the image to be rendered. The image is rendered with its original size (width and height).
 #### Usage
 ```json
 {
@@ -137,9 +144,10 @@ Form element that displays an Image to the user, having an **imageLink** prop co
     "imageLink": "https://surveyjs.io/Content/Images/examples/image-picker/lion.jpg"
 }
 ```
+This element does not produce an answer.
 
 ### Image Picker
-Allows user to select image(s) displayed in a grid. Each image has a **imageLink** prop containing the link of the image to be rendered, having a **value** associated with it.
+Allows user to select image(s) displayed in a grid. Each image has a **imageLink** prop containing the link of the image to be rendered, having a **value** associated with it. All the images displayed in the grid are grouped inside the **choices** array.
 #### Usage
 ```json
 {
@@ -158,6 +166,7 @@ Allows user to select image(s) displayed in a grid. Each image has a **imageLink
     ]
 }
 ```
+The answer will have an array in the **value** field containing the values associated with the picked images.
 #### Answer
 ```json
 {
