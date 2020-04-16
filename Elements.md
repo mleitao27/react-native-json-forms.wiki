@@ -118,9 +118,13 @@ This element allows the user to pick and upload a file from its device. This fil
     "maxSize": 0
 }
 ```
+The answer's **value** field will have the base64 file data.
 #### Answer
 ```json
-
+{
+    "type": "file",
+    "value": "TWFuIGlzIGRpc3Rpbmd1aXNoZWQsIG5vdCBvbmx5IGJ5IGhpcyBy..."
+}
 ```
 
 ### Html
