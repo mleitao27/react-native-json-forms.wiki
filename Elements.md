@@ -444,7 +444,7 @@ The answer's **values** field holds the inputed text.
 The Extra Elements are not comprised by the SurveyJS tool but where developed to provide more options to the users of this package.
 
 ### Camera
-Date and time pickers. Props **type** selects if the element will allow to pick a date(datepicker) or a time(timepicker). The **mode** prop allows to pick date and time manually(manual) or to automatically(auto) select the current date or time.
+This element allow the user to take a pictures using the device's camera, the taken photo is then previewed in the form page. When the form is submit the photo data is collected in base64. The camara element is not currently sending the correct data.
 #### Usage
 ```json
 {
@@ -454,7 +454,10 @@ Date and time pickers. Props **type** selects if the element will allow to pick 
 ```
 #### Answer
 ```json
-
+{
+    "type": "camera",
+    "value": "TWFuIGlzIGRpc3Rpbmd1aXNoZWQsIG5vdCBvbmx5IGJ5IGhpcyBy..."
+}
 ```
 ### Date Picker
 Allows user to pick a specific date. The **mode** prop allows to pick it manually(manual) or to automatically(auto) select the current date.
@@ -463,10 +466,11 @@ Allows user to pick a specific date. The **mode** prop allows to pick it manuall
 {
     "type": "datepicker",
     "name": "Datepicker Title",
-    "mode": "manual"
+    "mode": {"auto, "manual"}
 }
 ```
 #### Answer
+The **value** field in the answer holds the date collected by the component in a dd:mm:yyyy format.
 ```json
 {
     "type": "datepicker",
@@ -480,14 +484,15 @@ Allows user to pick a specific time. The **mode** prop allows to pick it manuall
 {
     "type": "timepicker",
     "name": "Timepicker Title",
-    "mode": "manual"
+    "mode": {"auto, "manual"}
 }
 ```
 #### Answer
+The **value** field in the answer holds the time collected by the component in a hh:mm:ss format.
 ```json
 {
     "type": "timepicker",
-    "value": "4:9:30",
+    "value": "14:19:30"
 }
 ```
 
@@ -504,6 +509,7 @@ Slider bar that will allow the user to choose a value between **min** and  **max
 }
 ```
 #### Answer
+The answer will have a **value** field with the value selected using the slider bar.
 ```json
 {
     "type": "range",
