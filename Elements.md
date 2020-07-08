@@ -444,7 +444,7 @@ The answer's **values** field holds the inputed text.
 The Extra Elements are not comprised by the SurveyJS tool but where developed to provide more options to the users of this package.
 
 ### Camera
-This element allow the user to take a pictures using the device's camera, the taken photo is then previewed in the form page. When the form is submit the photo data is collected in base64. The camara element is not currently sending the correct data.
+This element allow the user to take a pictures using the device's camera, the taken photo is then previewed in the form page. When the form is submit the photo data is collected in base64.
 #### Usage
 ```json
 {
