@@ -92,7 +92,7 @@ The questions ID is a feature introduced by version 1.1.0. Because the only way 
 ```
 
 ## Required Elements
-The required elements is a feature introduced by version 1.1.8. By adding the **required** field to any of the form's elements impossibilitates its submission until those element's questions are answered. This field defaults to false should receive a boolean as value in the configuration JSON. Elements such as **expression**, **imageElement**
+The required elements is a feature introduced by version 1.1.8. By adding the **required** field to any of the form's elements impossibilitates its submission until those element's questions are answered. This field defaults to false should receive a boolean as value in the configuration JSON. Elements such as **expression**, **image**, **html** or any custom elements where the final answer may be an empty string may not be compatible with this feature.
 ```json
 {
     "pages": [
