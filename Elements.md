@@ -27,7 +27,7 @@ The **value** field in the answer can be **true** or **false** depending on the 
 ```
 
 ### Checkbox
-List of options that can be selected/unselected on press. State is shown with a checkbox icon. The **choices** array contains the items to be displayed in the list.
+List of options that can be selected/unselected on press. State is shown with a checkbox icon. The **choices** array contains the items to be displayed in the list. The **icon** field allows to choose between squarered or circular checkboxes (defaults to circle).
 #### Usage
 ```json
 {
@@ -38,7 +38,8 @@ List of options that can be selected/unselected on press. State is shown with a 
         "item2",
         "item3",
         ...
-    ]
+    ],
+    "icon": {"square", "circle"}
 }
 ```
 #### Answer
