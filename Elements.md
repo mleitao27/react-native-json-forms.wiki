@@ -153,12 +153,18 @@ Form element that displays an Image to the user, having an **imageLink** prop co
 This element does not produce an answer.
 
 ### Image Picker
-Allows user to select image(s) displayed in a grid. Each image has a **imageLink** prop containing the link of the image to be rendered, having a **value** associated with it. All the images displayed in the grid are grouped inside the **choices** array.
+Allows user to select image(s) displayed in a grid. Each image has a **imageLink** prop containing the link of the image to be rendered, having a **value** associated with it. All the images displayed in the grid are grouped inside the **choices** array. Optionally, there is 3 customization fields to this element: **numberPerLine** that determines the number of images per line, **imageSize** that defines the size of the images to be displayed ("small", "medium" or "big") and **singleChoice**, a boolean value that allows multiple choices or not.
+
 #### Usage
 ```json
 {
     "type": "imagepicker",
     "name": "imagepicker title",
+
+    "numberPerLine": 2,
+    "imageSize": "medium",
+    "singleChoice": true,
+
     "choices": [
         {
             "value": "lion",
