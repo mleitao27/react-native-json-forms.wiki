@@ -116,7 +116,6 @@ The required elements is a feature introduced by version 1.1.8. By adding the **
 The issues found will be solved and implemented in future versions. Issues to be solved soon:
 - [Matrix and Matrix Dropdown fix layout](https://github.com/mleitao27/react-native-json-forms/issues/1)
 - [IOS rotation](https://github.com/mleitao27/react-native-json-forms/issues/2)
-- [Image Picker use dimensions](https://github.com/mleitao27/react-native-json-forms/issues/3)
 - [Matrix Dynamic implementation](https://github.com/mleitao27/react-native-json-forms/issues/6)
 - [Panel and Panel Dynamic implementation](https://github.com/mleitao27/react-native-json-forms/issues/7)
 - [Make extension optional](https://github.com/mleitao27/react-native-json-forms/issues/8)
